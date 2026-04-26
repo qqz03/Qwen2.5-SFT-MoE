@@ -1,4 +1,8 @@
-# Qwen2.5-0.5B Dense-to-MoE Upcycling
+# Qwen2.5-0.5B SFT Dense-to-MoE 
+
+[![HuggingFace Model](https://img.shields.io/badge/🤗%20Model-qqz03%2FQwen2.5--SFT--MoE-blue)](https://huggingface.co/qqz03/Qwen2.5-SFT-MoE)
+
+> **Trained MoE checkpoint:** [huggingface.co/qqz03/Qwen2.5-SFT-MoE](https://huggingface.co/qqz03/Qwen2.5-SFT-MoE)
 
 This project converts the dense [Qwen2.5-0.5B](https://huggingface.co/Qwen/Qwen2.5-0.5B) language model into a fine-grained Mixture-of-Experts (MoE) architecture via parameter-preserving FFN partitioning, followed by a two-stage supervised fine-tuning (SFT) curriculum. Router weights are initialized from K-Means centroids of the dense model's hidden states, with unit-norm normalization to prevent softmax saturation. Evaluation is conducted through [LM Evaluation Harness](https://github.com/EleutherAI/lm-evaluation-harness) to ensure reproducible, protocol-consistent benchmark results.
 
