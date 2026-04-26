@@ -1,0 +1,27 @@
+tag:
+- super-glue-lm-eval-v1
+task: boolq_local
+dataset_path: parquet
+output_type: multiple_choice
+training_split: train
+validation_split: validation
+doc_to_text: '{{passage}}
+
+  Question: {{question}}?
+
+  Answer:'
+doc_to_target: label
+doc_to_choice:
+- 'no'
+- 'yes'
+should_decontaminate: true
+doc_to_decontamination_query: passage
+metric_list:
+- metric: acc
+metadata:
+  version: 2.0
+dataset_name: null
+dataset_kwargs:
+  data_files:
+    train: /home/qianqz/Dataset/BoolQ/data/train-00000-of-00001.parquet
+    validation: /home/qianqz/Dataset/BoolQ/data/validation-00000-of-00001.parquet

@@ -1,0 +1,8 @@
+{
+  "stage": 2,
+  "total_steps": 520,
+  "final_lm_loss": 1.0658178329467773,
+  "final_aux_loss": 0.029205968603491783,
+  "min_lm_loss": 0.8153736591339111,
+  "total_time_min": 11.255455609162649
+}

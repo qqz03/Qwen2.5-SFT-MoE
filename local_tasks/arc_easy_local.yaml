@@ -1,0 +1,31 @@
+tag:
+- ai2_arc
+task: arc_easy_local
+dataset_path: parquet
+output_type: multiple_choice
+training_split: train
+validation_split: validation
+test_split: test
+doc_to_text: 'Question: {{question}}
+
+  Answer:'
+doc_to_target: '{{choices.label.index(answerKey)}}'
+doc_to_choice: '{{choices.text}}'
+should_decontaminate: true
+doc_to_decontamination_query: 'Question: {{question}}
+
+  Answer:'
+metric_list:
+- metric: acc
+  aggregation: mean
+  higher_is_better: true
+- metric: acc_norm
+  aggregation: mean
+  higher_is_better: true
+metadata:
+  version: 1.0
+dataset_name: null
+dataset_kwargs:
+  data_files:
+    train: /home/qianqz/Dataset/ARC/ARC-Easy/train-00000-of-00001.parquet
+    test: /home/qianqz/Dataset/ARC/ARC-Easy/test-00000-of-00001.parquet

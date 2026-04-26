@@ -1,0 +1,164 @@
+{
+  "meta": {},
+  "models": {
+    "Dense-orig": {
+      "primary_metrics": {
+        "arc_challenge": {
+          "metric": "acc_norm,none",
+          "value": 0.35409556313993173
+        },
+        "arc_easy": {
+          "metric": "acc_norm,none",
+          "value": 0.5841750841750841
+        },
+        "boolq": {
+          "metric": "acc,none",
+          "value": 0.0
+        },
+        "gsm8k": {
+          "metric": "exact_match,strict-match",
+          "value": 0.33586050037907506
+        }
+      },
+      "entropy_summary": {}
+    },
+    "MoE-Init": {
+      "primary_metrics": {
+        "arc_challenge": {
+          "metric": "acc_norm,none",
+          "value": 0.257679180887372
+        },
+        "arc_easy": {
+          "metric": "acc_norm,none",
+          "value": 0.25252525252525254
+        },
+        "boolq": {
+          "metric": "acc,none",
+          "value": 0.0
+        },
+        "gsm8k": {
+          "metric": "exact_match,strict-match",
+          "value": 0.0
+        }
+      },
+      "entropy_summary": {
+        "arc_challenge": {
+          "mean": 1.0151,
+          "min": 0.6932,
+          "max": 1.2457,
+          "n_layers": 24
+        },
+        "arc_easy": {
+          "mean": 1.1455,
+          "min": 0.6941,
+          "max": 1.3614,
+          "n_layers": 24
+        },
+        "boolq": {
+          "mean": 1.0913,
+          "min": 0.6936,
+          "max": 1.3048,
+          "n_layers": 24
+        },
+        "gsm8k": {
+          "mean": 0.9539,
+          "min": 0.7012,
+          "max": 1.2391,
+          "n_layers": 24
+        }
+      }
+    },
+    "MoE-Stage1": {
+      "primary_metrics": {
+        "arc_challenge": {
+          "metric": "acc_norm,none",
+          "value": 0.20648464163822525
+        },
+        "arc_easy": {
+          "metric": "acc_norm,none",
+          "value": 0.2866161616161616
+        },
+        "boolq": {
+          "metric": "acc,none",
+          "value": 0.0
+        },
+        "gsm8k": {
+          "metric": "exact_match,strict-match",
+          "value": 0.0
+        }
+      },
+      "entropy_summary": {
+        "arc_challenge": {
+          "mean": 1.0949,
+          "min": 0.6931,
+          "max": 1.297,
+          "n_layers": 24
+        },
+        "arc_easy": {
+          "mean": 1.0705,
+          "min": 0.6932,
+          "max": 1.2764,
+          "n_layers": 24
+        },
+        "boolq": {
+          "mean": 1.099,
+          "min": 0.6932,
+          "max": 1.377,
+          "n_layers": 24
+        },
+        "gsm8k": {
+          "mean": 1.1435,
+          "min": 0.6934,
+          "max": 1.348,
+          "n_layers": 24
+        }
+      }
+    },
+    "MoE-Stage2": {
+      "primary_metrics": {
+        "arc_challenge": {
+          "metric": "acc_norm,none",
+          "value": 0.21160409556313994
+        },
+        "arc_easy": {
+          "metric": "acc_norm,none",
+          "value": 0.28535353535353536
+        },
+        "boolq": {
+          "metric": "acc,none",
+          "value": 0.0
+        },
+        "gsm8k": {
+          "metric": "exact_match,strict-match",
+          "value": 0.0
+        }
+      },
+      "entropy_summary": {
+        "arc_challenge": {
+          "mean": 1.0618,
+          "min": 0.6934,
+          "max": 1.2997,
+          "n_layers": 24
+        },
+        "arc_easy": {
+          "mean": 1.0503,
+          "min": 0.6937,
+          "max": 1.3019,
+          "n_layers": 24
+        },
+        "boolq": {
+          "mean": 1.0454,
+          "min": 0.6937,
+          "max": 1.3308,
+          "n_layers": 24
+        },
+        "gsm8k": {
+          "mean": 1.1531,
+          "min": 0.6989,
+          "max": 1.3571,
+          "n_layers": 24
+        }
+      }
+    }
+  }
+}

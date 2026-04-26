@@ -1,0 +1,8 @@
+include: arc_easy_local.yaml
+task: arc_challenge_local
+dataset_path: parquet
+dataset_name: null
+dataset_kwargs:
+  data_files:
+    train: /home/qianqz/Dataset/ARC/ARC-Challenge/train-00000-of-00001.parquet
+    test: /home/qianqz/Dataset/ARC/ARC-Challenge/test-00000-of-00001.parquet

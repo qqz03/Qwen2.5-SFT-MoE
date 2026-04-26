@@ -1,0 +1,15 @@
+transformers==4.47.1
+accelerate==1.2.0
+datasets==2.21.0
+tokenizers>=0.20.0
+scikit-learn==1.5.1
+k-means-constrained==0.9.0
+scipy>=1.14.1
+numpy>=2.1.1
+matplotlib==3.9.0
+seaborn==0.13.2
+pandas==2.2.2
+lm_eval[hf]==0.4.9.1
+tiktoken
+sentencepiece
+tqdm
